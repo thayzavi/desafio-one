@@ -1,0 +1,93 @@
+body {
+    font-family: Arial, sans-serif;
+    background-image: url('src/fundo.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background-color: #f8f8f8;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 90%;
+    max-width: 500px;
+}
+
+h1,
+h2 {
+    color: #333;
+}
+
+.input-container {
+    margin-bottom: 20px;
+}
+
+#nome-amigo {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width: 70%;
+    color: blueviolet;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    color: #fff;
+    cursor: pointer;
+    font-size: 16px;
+    margin-left: 10px;
+}
+
+#adicionar {
+    background-color: #ffa600;
+}
+
+#adicionar:hover {
+    background-color: #45a049;
+}
+
+#sortear {
+    background-color: #52f321;
+}
+
+#sortear:hover {
+    background-color: #abffa0;
+}
+
+#reiniciar {
+    background-color: #f44336;
+}
+
+#reiniciar:hover {
+    background-color: #da190b;
+}
+
+.lista-container {
+    margin-bottom: 20px;
+}
+
+#lista-amigos {
+    font-size: 18px;
+    color: #1100ff;
+    margin-top: 10px;
+}
+
+.resultado-container {
+    margin-top: 20px;
+}
+
+#resultado {
+    font-size: 24px;
+    color: #e91e63;
+    font-weight: bold;
+}
